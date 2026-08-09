@@ -106,6 +106,7 @@ In the long term, I am interested in combining Data Engineering, Machine Learnin
 ## 📫 Contact
 
 GitHub: [adriangilreyes](https://github.com/adriangilreyes)
+email: gilreeyes.5@gmail.com
 
 ---
 
